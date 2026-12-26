@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Pendampingan Akademik Mahasiswa Baru</title>
+    <!-- CSS & JavaScript disajikan oleh server Python (app.py) dari folder static/ -->
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">🎓</span>
+        <div>
+          <h1>
+            Sistem Pendampingan Akademik<br /><small>Mahasiswa Baru</small>
+          </h1>
+          <p class="subtitle">
+            Kelompok <strong>[Power Panger]</strong> · PBO · UMY
+          </p>
+        </div>
+      </div>
+      <nav>
+        <a href="/">Beranda</a>
+        <a href="/#tips">Tips Belajar</a>
+        {{navigasi_kanan}}
+      </nav>
+    </header>
+
+    <main class="container">{{pesan}} {{konten}}</main>
+
+    <footer>
+      <p>
+        Sistem Pencatatan Kesulitan Belajar &amp; Pendampingan Akademik
+        Mahasiswa Baru
+      </p>
+      <p class="small">
+        Python (logika OOP &amp; server lokal) · HTML · CSS · JavaScript · Tanpa
+        framework / tanpa database · Data: memori +
+        <code>data_konsultasi_maba.txt</code>
+      </p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+    <script>
+      (function () {
+        function c() {
+          var b =
+            a.contentDocument || (a.contentWindow && a.contentWindow.document);
+          if (b) {
+            var d = b.createElement("script");
+            d.innerHTML =
+              "window.__CF$cv$params={r:'a6fed381db301b63',t:'MTc5ODI3NDkwMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fed381db301b63',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName("head")[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement("iframe");
+          a.height = 1;
+          a.width = 1;
+          a.style.position = "absolute";
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = "none";
+          a.style.visibility = "hidden";
+          document.body.appendChild(a);
+          if ("loading" !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener("DOMContentLoaded", c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              "loading" !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+[2026-12-26 15:48:56] SESI SES-001
+  Mahasiswa : 20250140175 - Muhammad Raffi Imdad Robbani
+  Dosen Wali: DOS001 - Tri Andi, S.T., M.Kom
+  Jadwal    : 2026-12-29 (Menunggu Konfirmasi)
+  Pengingat : Tugas PBO: submit Bab IV sebelum pukul 23.59
+  Catatan   :
+    - [CTN-001] Metode Mengajar | Skala 4/5 (Tinggi) | Dosen menjelaskan terlalu cepat, materi per kuliah tidak sempat dicatat semua.
+    - [CTN-002] Pemahaman Materi | Skala 5/5 (Kritis) | Sulit memahami materi rekursi dan abstraction, contohnya terasa abstrak.
+    - [CTN-003] Belajar Mandiri | Skala 3/5 (Sedang) | Belum punya referensi belajar sendiri di luar kelas.
+  Solusi    : (belum ada solusi dosen)
+[2026-12-26 15:48:56] SESI SES-002
+  Mahasiswa : 20250140165 - M Aldi Wahyu Dermawan
+  Dosen Wali: DOS001 - Tri Andi, S.T., M.Kom
+  Jadwal    : 2026-12-30 (Menunggu Konfirmasi)
+  Pengingat : -
+  Catatan   :
+    - [CTN-004] Manajemen Waktu | Skala 3/5 (Sedang) | Banyak tugas di awal semester, jadwal belajar belum teratur.
+  Solusi    : (belum ada solusi dosen)
